@@ -46,6 +46,13 @@ Corrects Windows scheduled-task hidden-state reporting and adds a regression tes
 
 ## Professional Cybersecurity Experience
 
+### Legal Pythia — Cybersecurity Intern
+**2026–Present**
+
+- Contributing to a Rust-based network traffic monitoring project, with a focus on packet parsing and TCP/IP traffic analysis.
+- Working on behavior-preserving packet parser refactoring, automated tests, code-quality checks and technical documentation.
+- Collaborating through GitHub pull requests, code reviews and architecture decision records (ADRs).
+
 ### Panos.AI — Cybersecurity Intern
 **June–August 2026 · 320 hours**
 
