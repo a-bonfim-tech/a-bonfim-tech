@@ -35,8 +35,8 @@ Corrects Windows scheduled-task hidden-state reporting and adds a regression tes
 <details>
 <summary><strong>Additional security projects</strong></summary>
 
-- [Cybersecurity Private Cloud Homelab](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab) — validated native PF segmentation, routing, NAT and allow/deny behavior; Suricata and Wazuh detections passed positive and bounded negative tests.
-- [TShark Teamwork SOC Case Study](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study) — independent TShark network analysis with a reproducible synthetic PCAP and retained outputs for independent verification, alongside clearly separated historical TryHackMe training.
+- [TShark Teamwork SOC Case Study](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study) — reproducible synthetic PCAP, TShark packet/TCP/HTTP outputs, timeline, SHA-256 validation and a Tier 1 triage interpretation; historical TryHackMe training remains separately labeled.
+- [Cybersecurity Private Cloud Homelab](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab) — validated native FreeBSD PF segmentation, routing, NAT and allow/deny behavior, plus bounded Suricata offline and Wazuh-native rule tests; no production SIEM or unified live packet path is claimed.
 - [Kali DevSecOps Baseline](https://github.com/a-bonfim-tech/kali-devsecops-baseline) — collected dated Linux security-state evidence covering firewall, services and authentication, with repeatable baseline outputs retained for review.
 - [Security+ Crypto Lab](https://github.com/a-bonfim-tech/security-plus-crypto-lab) — retained TLS handshake and certificate-analysis evidence.
 

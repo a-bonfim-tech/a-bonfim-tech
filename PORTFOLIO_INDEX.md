@@ -1,29 +1,36 @@
 # SOC portfolio index
 
-Primary target: first SOC Analyst / Junior Cybersecurity role. No production SOC experience claimed. Public portfolio evidence is separated from synthetic, guided and specification-only work.
+**Target:** first SOC Analyst / Junior Security Operations role. This portfolio demonstrates controlled-lab work and documented technical contributions; it does not claim production SOC employment or customer incident handling.
 
-## Current public evidence order
+## Public portfolio — recommended review order
 
-| Priority / category | Project | What it proves | What it does not prove | Evidence / reproduction | Interview support |
-|---|---|---|---|---|---|
-| **1 — SOC Core** | [soc-analyst-lab](https://github.com/a-bonfim-tech/soc-analyst-lab) | Evidence-bounded controlled-lab SOC investigations with Microsoft Defender for Endpoint/XDR, Microsoft Sentinel KQL runtime, real Windows endpoint telemetry, phishing/email and controlled network evidence, severity/disposition decisions and Sigma validation | No production SOC employment, customer incident handling, production Microsoft Sentinel/Defender administration, enterprise-scale operations or real adversary incident | [README](https://github.com/a-bonfim-tech/soc-analyst-lab) / [SOC-2026-006 investigation](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/03-investigations/SOC-2026-006/investigation.md) / [Sentinel KQL runtime](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/04-detection-rules/kql/SOC-2026-006/README.md) / [SOC-2026-003 Windows endpoint](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/03-investigations/SOC-2026-003/CASE_OVERVIEW.md) | Walk through SOC-2026-006 from Defender for Endpoint alert to XDR incident, Sentinel KQL, severity reassessment and closure; contrast with SOC-2026-007 phishing escalation and explicit laboratory boundaries |
-| 2 | [cybersecurity-private-cloud-homelab](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab) | Retained native PF records and synthetic Suricata/Wazuh test outputs | No production SIEM, real adversary incident or unified packet path | [docs/evidence/executions/wazuh/WAZUH-EXEC-001-result.txt](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab/blob/main/docs/evidence/executions/wazuh/WAZUH-EXEC-001-result.txt) / [REPRODUCE.md](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab/blob/main/REPRODUCE.md) | Explain rule 100010; distinguish alert from prevention; explain negative controls; separate two clocks; justify escalation |
-| 3 | [kali-devsecops-baseline](https://github.com/a-bonfim-tech/kali-devsecops-baseline) | Dated Linux state collection and reporting | No complete alert-led incident or production Linux responsibility | [evidence/2026-01-15/01_system.txt](https://github.com/a-bonfim-tech/kali-devsecops-baseline/blob/main/evidence/2026-01-15/01_system.txt) / [REPRODUCE.md](https://github.com/a-bonfim-tech/kali-devsecops-baseline/blob/main/REPRODUCE.md) | What auth data exists; what command failed; how preserve timestamps; what proves firewall state; what missing evidence blocks closure |
-| 4 | [tshark-teamwork-soc-case-study](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study) | Guided training narrative and bounded methodology | No retained PCAP/command output or independently verified incident | [README.md](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study/blob/main/README.md) / [REPRODUCE.md](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study/blob/main/REPRODUCE.md) | What did platform supply; does POST prove theft; which packet supports IOC; how timezone is known; why reputation is not proof |
-| 5 | [security-plus-crypto-lab](https://github.com/a-bonfim-tech/security-plus-crypto-lab) | Retained local TLS handshake and certificate observations | No production PKI ownership, compliance or incident response | [evidence/02_tls13_handshake.txt](https://github.com/a-bonfim-tech/security-plus-crypto-lab/blob/main/evidence/02_tls13_handshake.txt) / [REPRODUCE.md](https://github.com/a-bonfim-tech/security-plus-crypto-lab/blob/main/REPRODUCE.md) | Which protocol negotiated; what proves certificate trust; what cipher proves; what is missing; how reproduce safely |
+| Priority | Project | What a recruiter can verify | Evidence boundary | Interview focus |
+|---|---|---|---|---|
+| **1 — SOC Core** | [SOC Analyst Lab](https://github.com/a-bonfim-tech/soc-analyst-lab) | Seven documented investigations; Defender for Endpoint/XDR and Microsoft Sentinel evidence in an authorized disposable lab; Windows endpoint telemetry; phishing and network cases; KQL/Sigma artifacts; severity, disposition and escalation reasoning | No production SOC employment, customer incident handling, enterprise-scale monitoring or production administration. Cases have different provenance; consult each case's evidence state. | Walk through [SOC-2026-006](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/03-investigations/SOC-2026-006/investigation.md), then contrast with the [SOC-2026-007 phishing escalation](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/03-investigations/SOC-2026-007/investigation.md). |
+| **2 — Network Analysis** | [TShark Teamwork SOC Case Study](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study) | Independently reproducible synthetic PCAP, generator, retained TShark packet/TCP/HTTP outputs, timeline, SHA-256 manifest and Tier 1 triage interpretation | Synthetic controlled traffic proves analysis mechanics, not real phishing, credential theft or production traffic. Historical TryHackMe training is separately labeled; its original PCAP and command transcript are not retained. | Reproduce the [PCAP lab](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study/blob/main/REPRODUCE.md), explain the [Tier 1 triage note](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study/blob/main/SOC_TRIAGE.md), and distinguish observed packet facts from inference. |
+| **3 — Detection / Network Security** | [Cybersecurity Private Cloud Homelab](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab) | Native FreeBSD PF lab segmentation/routing/NAT evidence; Suricata offline positive and bounded negative PCAP tests; Wazuh 4.14.7 native `wazuh-logtest` rule evaluation; evidence manifest and CI validation | Synthetic detections and bounded native rule tests do not prove a continuously operating SIEM, production ingestion, a unified live packet path or control effectiveness. Native PF and reference nftables evidence are separate. | Explain [Wazuh execution evidence](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab/blob/main/docs/evidence/executions/wazuh/README.md), the [Tier 1 walkthrough](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab/blob/main/docs/evidence/SOC-TIER1-DETECTION-WALKTHROUGH.md), and why an IDS alert does not prove firewall blocking. |
+| **4 — TLS / Cryptography** | [Security+ Crypto Lab](https://github.com/a-bonfim-tech/security-plus-crypto-lab) | Retained local TLS handshake and certificate-analysis observations | No production PKI ownership, compliance certification or incident response is claimed. | Explain the [TLS evidence](https://github.com/a-bonfim-tech/security-plus-crypto-lab/tree/main/evidence) and [reproduction procedure](https://github.com/a-bonfim-tech/security-plus-crypto-lab/blob/main/REPRODUCE.md). |
 
-## Categories and gaps
+## Competency coverage
 
-- **SOC Core:** the dedicated [soc-analyst-lab](https://github.com/a-bonfim-tech/soc-analyst-lab) is public and is the primary SOC review path; the homelab remains supporting network/detection evidence.
-- **Detection Engineering / SIEM:** public evidence includes homelab Suricata/Wazuh validation, Sigma rules, retained Azure Data Explorer/Kusto KQL-runtime results and controlled-lab Microsoft Sentinel KQL runtime in `soc-analyst-lab`; no continuously operating production SOC pipeline, production Microsoft Sentinel administration or production Sigma deployment is claimed.
-- **DFIR / Windows:** public `soc-analyst-lab` evidence includes sanitized derived artifacts from real Windows endpoint EventRecord XML, including Windows Security, Sysmon and PowerShell telemetry used for multi-source investigation and timeline reconstruction. This is controlled-lab endpoint evidence, not a production forensic acquisition.
-- **Network Security:** homelab detection/PF, guided TShark, local TLS. Packet analysis, detection and enforcement are separate.
+- **SOC investigation and triage:** alert context, evidence correlation, bounded timelines, severity reassessment, disposition and escalation.
+- **SIEM / EDR:** controlled-lab Microsoft Defender XDR, Defender Advanced Hunting and Sentinel KQL evidence; Wazuh native rule-test evidence.
+- **Detection engineering:** Sigma and KQL artifacts, Suricata rule testing, positive/negative controls and documented semantic limitations.
+- **Network analysis:** TShark packet inspection, TCP conversation analysis, HTTP extraction, request/response correlation and PCAP integrity checks.
+- **Endpoint investigation:** sanitized derived Windows Security, Sysmon and PowerShell telemetry from an authorized disposable lab.
+- **Evidence handling:** provenance, hashes, reproducibility, explicit unknowns and separation of observation from inference.
 
-## Recruiter-facing scope
+## Important scope distinctions
 
-The public portfolio is intentionally concentrated on SOC investigation, network detection, Linux evidence collection, packet analysis and TLS interpretation.
+- Synthetic PCAPs and fixtures are not real incidents.
+- Controlled-lab Defender/Sentinel execution is not production SOC experience.
+- Wazuh `wazuh-logtest` is rule evaluation, not proof of an operating SIEM pipeline.
+- Suricata offline replay is not firewall enforcement.
+- Native FreeBSD PF validation, reference nftables enforcement and detection tests are separate evidence packages.
+- Historical TryHackMe notes are training-derived and must not be presented as independently reproduced findings.
 
-Advanced AI, governance and software-engineering projects are maintained separately and are not part of the primary SOC Analyst / Tier 1 recruiter path.
+## Recruiter-facing path
 
+Start with the [SOC Analyst Lab README](https://github.com/a-bonfim-tech/soc-analyst-lab), then review the TShark case study and the Homelab detection walkthrough. Use the linked interview artifacts to demonstrate the exact commands, evidence, limitations and decisions you can personally explain and reproduce.
 
-[Publication gate](PRIVATE_REPOSITORY_PUBLICATION_GATE.md) · [CV evidence map](SOC_PORTFOLIO_TO_CV_MAP.md)
+[CV / LinkedIn evidence map](SOC_PORTFOLIO_TO_CV_MAP.md)
