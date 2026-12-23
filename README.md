@@ -1,6 +1,6 @@
 # André Bonfim — SOC Analyst | Security Operations
 
-I investigate alerts, correlate evidence, assess severity, and document clear closure or escalation decisions.
+My SOC portfolio demonstrates alert triage, evidence correlation, severity assessment, and documented closure or escalation decisions in controlled laboratories.
 
 ## SOC Analyst Lab — Primary SOC Portfolio
 
@@ -20,11 +20,11 @@ Evidence: documented investigations in controlled laboratory environments. Indiv
 
 **[TShark Teamwork SOC Case Study](https://github.com/a-bonfim-tech/tshark-teamwork-soc-case-study)**
 
-Reproducible synthetic PCAP lab with TShark packet/TCP/HTTP analysis, retained outputs, timeline reconstruction, SHA-256 integrity verification and a Tier 1 triage interpretation. Historical TryHackMe training is separately labeled.
+Reproducible synthetic PCAP lab with TShark packet/TCP/HTTP analysis, retained outputs, timeline reconstruction, SHA-256 integrity verification, automated HTTP timeline and form-field checks, and a Tier 1 triage interpretation. Historical TryHackMe training is separately labeled.
 
 **[Cybersecurity Private Cloud Homelab](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab)**
 
-Native FreeBSD PF lab segmentation, routing and NAT evidence; bounded Suricata offline positive/negative tests; Wazuh-native rule evaluation. This does not claim production SIEM operation or a unified live packet path.
+Native FreeBSD PF lab segmentation, routing and NAT evidence; bounded Suricata offline positive/negative tests; Wazuh-native rule evaluation, a documented Tier 1 triage case and illustrative Tier 2 handover. This does not claim production SIEM operation or a unified live packet path.
 
 [Portfolio index](PORTFOLIO_INDEX.md) · [CV / LinkedIn evidence map](SOC_PORTFOLIO_TO_CV_MAP.md)
 
@@ -41,6 +41,18 @@ Fixed offline collector handling of source-level preconditions and added regress
 [PR #9119 — Fix scheduled_tasks hidden state on Windows](https://github.com/osquery/osquery/pull/9119)
 
 Submitted a fix for Windows scheduled-task hidden-state reporting with a regression test. **Open upstream PR — not merged.**
+
+**Microsoft Sentinel — open upstream contribution**
+
+[PR #16030 — ASIM OpenSSH parser support for sshd-session](https://github.com/Azure/Azure-Sentinel/pull/16030)
+
+Updated parser filters for OpenSSH 9.8+ authentication telemetry. Static and build checks reported passing; official KQL runtime tests remain pending.
+
+**pySigma Kusto backend — open upstream contribution**
+
+[PR #53 — Fix IPv6 CIDR conversion](https://github.com/AttackIQ/pySigma-backend-kusto/pull/53)
+
+Added IP-family-aware KQL generation and regression tests; 125 tests reported passing. Query generation tests do not establish live Kusto execution.
 
 ## Professional Cybersecurity Experience
 
@@ -64,8 +76,6 @@ Submitted a fix for Windows scheduled-task hidden-state reporting with a regress
 ## Additional Security Projects
 
 - [Security+ Crypto Lab](https://github.com/a-bonfim-tech/security-plus-crypto-lab) — retained local TLS handshake and certificate-analysis evidence.
-- [Velociraptor contribution](https://github.com/Velocidex/velociraptor/pull/5046) — merged upstream.
-- [osquery contribution](https://github.com/osquery/osquery/pull/9119) — open upstream PR.
 
 ## Contact & Continued Development
 
