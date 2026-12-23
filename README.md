@@ -54,6 +54,12 @@ Updated parser filters for OpenSSH 9.8+ authentication telemetry. Static and bui
 
 Added IP-family-aware KQL generation and regression tests; 125 tests reported passing. Query generation tests do not establish live Kusto execution.
 
+**Google Timesketch — open upstream contribution**
+
+[PR #3916 — Persist analyzer initialization failures](https://github.com/google/timesketch/pull/3916)
+
+Added error-state persistence and a regression test for analyzer initialization failures. Local validation on Python 3.14.11: Black and Pylint passed; the affected test module reported 16 passed and 2 skipped. The latest formatting-only commit is `a9281ea3`. Upstream workflow execution is awaiting maintainer approval; **not merged**.
+
 ## Professional Cybersecurity Experience
 
 ### Legal Pythia — SOC Analyst Tier 1 Intern
@@ -74,6 +80,10 @@ Added IP-family-aware KQL generation and regression tests; 125 tests reported pa
 - Collaborated through GitHub pull requests, GitHub Actions, CodeQL and Linear; documented results in Python, JSON, JSON Schema and Markdown.
 
 ## Additional Security Projects
+
+**[Officer-Bound Digital Investigation Agent](https://github.com/a-bonfim-tech/officer-bound-digital-investigation-agent)**
+
+Go reference implementation exploring human-bound authorization, default-deny controls, replay protection, auditability, provenance and evidence integrity. Presented as a security engineering project, not as a production SOC platform.
 
 - [Security+ Crypto Lab](https://github.com/a-bonfim-tech/security-plus-crypto-lab) — retained local TLS handshake and certificate-analysis evidence.
 
