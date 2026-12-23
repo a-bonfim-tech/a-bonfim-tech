@@ -42,11 +42,11 @@ Fixed offline collector handling of source-level preconditions and added regress
 
 Submitted a fix for Windows scheduled-task hidden-state reporting with a regression test. **Open upstream PR — not merged.**
 
-**Microsoft Sentinel — open upstream contribution**
+**Microsoft Sentinel — draft upstream contribution**
 
 [PR #16030 — ASIM OpenSSH parser support for sshd-session](https://github.com/Azure/Azure-Sentinel/pull/16030)
 
-Updated parser filters for OpenSSH 9.8+ authentication telemetry. Static and build checks reported passing; official KQL runtime tests remain pending.
+Updated parser filters for OpenSSH 9.8+ authentication telemetry. **Draft PR — not yet ready for upstream review or merge.**
 
 **pySigma Kusto backend — open upstream contribution**
 
@@ -66,10 +66,8 @@ Added error-state persistence and a regression test for analyzer initialization 
 **November–December 2026 · Internship expected to end 28 December 2026**
 
 - Contributing to security operations activities and technical security analysis.
-- Developing a lightweight intrusion detection system proof of concept in Rust, covering TCP, UDP, ICMP, DNS and ARP traffic analysis and host/flow statistics.
-- Building modular detectors and initial detection logic for port scanning and SYN flood activity.
-- Structuring JSON alerts with severity, technical evidence and MITRE ATT&CK references where applicable.
-- Planning controlled Docker-lab tests; brute force, ARP spoofing and DNS tunnelling remain investigation/planning areas, not claimed completed detections.
+- Contributing to security operations activities and technical security analysis during a supervised internship.
+- Further project details and technical artifacts are withheld from this public profile pending confirmation of the employer's publication permission.
 
 ### Panos.AI — Cybersecurity Intern
 **June–August 2026 · 320 hours · Berlin**
