@@ -10,9 +10,9 @@ My SOC portfolio demonstrates alert triage, evidence correlation, severity asses
 
 Microsoft Defender for Endpoint / Defender XDR · Microsoft Sentinel · Windows · phishing/email · network · KQL · Sigma
 
-**Primary proof:** [SOC-2026-006 — EDR-to-SIEM Incident Lifecycle](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/03-investigations/SOC-2026-006/investigation.md)
+**Primary proof:** [SOC-2026-003 — Windows endpoint investigation](https://github.com/a-bonfim-tech/soc-analyst-lab/blob/main/03-investigations/SOC-2026-003/CASE_OVERVIEW.md)
 
-Defender for Endpoint alerts → Defender XDR incident → Microsoft Sentinel + KQL → severity reassessment → analyst disposition → resolution.
+Windows Security, Sysmon and PowerShell telemetry correlation; severity reassessment from Medium to Low.
 
 Evidence: documented investigations in controlled laboratory environments. Individual cases identify their own evidence provenance and limitations.
 
@@ -65,7 +65,6 @@ Added error-state persistence and a regression test for analyzer initialization 
 ### Legal Pythia — SOC Analyst Tier 1 Intern
 **November–December 2026 · Internship expected to end 28 December 2026**
 
-- Contributing to security operations activities and technical security analysis.
 - Contributing to security operations activities and technical security analysis during a supervised internship.
 - Further project details and technical artifacts are withheld from this public profile pending confirmation of the employer's publication permission.
 
