@@ -66,7 +66,9 @@ Added error-state persistence and a regression test for analyzer initialization 
 **November–December 2026 · Internship expected to end 28 December 2026**
 
 - Contributing to security operations activities and technical security analysis during a supervised internship.
-- Further project details and technical artifacts are withheld from this public profile pending confirmation of the employer's publication permission.
+- Developing a Rust-based network traffic monitoring proof of concept as part of IDS development, with work on packet parsing, TCP/HTTP traffic tracking and latency measurement.
+- Improving input validation, arithmetic robustness and automated tests; documenting architectural decisions and participating in code review.
+- Exploring additional protocol coverage and detection approaches; planned capabilities are not presented as implemented or production-validated.
 
 ### Panos.AI — Cybersecurity Intern
 **June–August 2026 · 320 hours · Berlin**
