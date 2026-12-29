@@ -51,7 +51,7 @@ Controlled-lab results are distinguished from production experience. Validation 
 | Project | Contribution | Status |
 |---|---|---|
 | Velociraptor | [PR #5046](https://github.com/Velocidex/velociraptor/pull/5046) — Offline collector preconditions | Merged |
-| osquery | [PR #9119](https://github.com/osquery/osquery/pull/9119) — Windows scheduled tasks | Open |
+| osquery | [PR #9119](https://github.com/osquery/osquery/pull/9119) — Corrected Windows scheduled-task hidden-state reporting; added regression coverage distinguishing hidden from disabled tasks | **Merged** |
 | Microsoft Sentinel | [PR #16030](https://github.com/Azure/Azure-Sentinel/pull/16030) — OpenSSH parser support | Draft |
 | pySigma Kusto | [PR #53](https://github.com/AttackIQ/pySigma-backend-kusto/pull/53) — IPv6 CIDR conversion | Draft |
 | Google Timesketch | [PR #3916](https://github.com/google/timesketch/pull/3916) — Analyzer failure persistence | Open |
