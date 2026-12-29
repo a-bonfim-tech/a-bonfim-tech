@@ -11,6 +11,13 @@
 | **3 — Detection / Network Security** | [Cybersecurity Private Cloud Homelab](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab) | Native FreeBSD PF lab segmentation/routing/NAT evidence; Suricata offline positive and bounded negative PCAP tests; Wazuh 4.14.7 native `wazuh-logtest` rule evaluation; evidence manifest and CI validation | Synthetic detections and bounded native rule tests do not prove a continuously operating SIEM, production ingestion, a unified live packet path or control effectiveness. Native PF and reference nftables evidence are separate. | Explain [Wazuh execution evidence](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab/blob/main/docs/evidence/executions/wazuh/README.md), the [Tier 1 walkthrough](https://github.com/a-bonfim-tech/cybersecurity-private-cloud-homelab/blob/main/docs/evidence/SOC-TIER1-DETECTION-WALKTHROUGH.md), and why an IDS alert does not prove firewall blocking. |
 | **4 — TLS / Cryptography** | [Security+ Crypto Lab](https://github.com/a-bonfim-tech/security-plus-crypto-lab) | Retained local TLS handshake and certificate-analysis observations | No production PKI ownership, compliance certification or incident response is claimed. | Explain the [TLS evidence](https://github.com/a-bonfim-tech/security-plus-crypto-lab/tree/main/evidence) and [reproduction procedure](https://github.com/a-bonfim-tech/security-plus-crypto-lab/blob/main/REPRODUCE.md). |
 
+## Accepted upstream open-source contributions
+
+- **[osquery #9119](https://github.com/osquery/osquery/pull/9119) — merged 29 December 2026:** corrected Windows `scheduled_tasks.hidden` to read the Task Scheduler `ITaskSettings::Hidden` property rather than the task's enabled state; added regression coverage verifying a hidden, disabled task reports `enabled = 0` and `hidden = 1`.
+- **[Velociraptor #5046](https://github.com/Velocidex/velociraptor/pull/5046) — merged:** offline collector preconditions.
+
+Other open and draft contributions are tracked in the profile README and are not represented as accepted upstream changes.
+
 ## Competency coverage
 
 - **SOC investigation and triage:** alert context, evidence correlation, bounded timelines, severity reassessment, disposition and escalation.
@@ -19,6 +26,7 @@
 - **Network analysis:** TShark packet inspection, TCP conversation analysis, HTTP extraction, request/response correlation and PCAP integrity checks.
 - **Endpoint investigation:** sanitized derived Windows Security, Sysmon and PowerShell telemetry from an authorized disposable lab.
 - **Evidence handling:** provenance, hashes, reproducibility, explicit unknowns and separation of observation from inference.
+- **Security engineering / open source:** C++ Windows API and COM integration, Task Scheduler property handling, regression testing and upstream code review through the merged osquery contribution.
 
 ## Important scope distinctions
 
